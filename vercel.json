@@ -30,6 +30,16 @@
       "source": "/blank",
       "destination": "/projects",
       "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/blog/categories/:category",
+      "destination": "/projects",
+      "permanent": true
     }
   ]
 }
