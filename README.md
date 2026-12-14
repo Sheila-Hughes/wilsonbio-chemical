@@ -25,3 +25,5 @@ R&D page now includes selected historical milestones from December 2020 R&D repo
 Seven rewritten articles are now standalone local pages under post/ retaining the existing Wix slugs; the Projects page links to each. /blog and category paths redirect to /projects. All previous Wix image and article URL dependencies were replaced with local assets and links. Pete and Brendan use named portraits extracted from the WBC biochar brochure. Award and technology photographs are captioned as contextual images where not specific to the article.
 
 Projects revision: Chesterfield 25 kg batch-load R&D facility; Hughes Energy named in Edmonton project; all technology licensing enquiry language removed. Original USDA ARS image D5096-1 downloaded and credited; Clariant group image sourced from original bioethanol press release; SAF uses WBC existing aviation marketing photograph (confirm photo reuse licence before public launch). Banknote graphic sourced from WBC/HEG promotional material.
+
+SAF article now includes the complete 2:30 WBC video, locally hosted as a streaming-optimised 720p MP4 with audio, poster, native playback controls and preload disabled.
