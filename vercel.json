@@ -1,0 +1,35 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/our-mission-impact",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/home-1-1-1",
+      "destination": "/team",
+      "permanent": true
+    },
+    {
+      "source": "/home-1-1-2-1",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/home-1-1-2-1-1",
+      "destination": "/fibre",
+      "permanent": true
+    },
+    {
+      "source": "/home-1-1-2-1-2",
+      "destination": "/systems",
+      "permanent": true
+    },
+    {
+      "source": "/blank",
+      "destination": "/projects",
+      "permanent": true
+    }
+  ]
+}
